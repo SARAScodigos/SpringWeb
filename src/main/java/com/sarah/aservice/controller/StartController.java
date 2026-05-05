@@ -12,10 +12,10 @@ public class StartController {
 
     private List<Usuario> listaUsuarios = new ArrayList<>();
     public StartController() {
-        listaUsuarios.add(new Usuario(1, "Carlos", 20));
-        listaUsuarios.add(new Usuario(2, "Luisa", 30));
-        listaUsuarios.add(new Usuario(3, "Diego", 40));
-        listaUsuarios.add(new Usuario(4, "Rosa", 50));
+        listaUsuarios.add(new Usuario(1L, "Carlos", 20));
+        listaUsuarios.add(new Usuario(2L, "Luisa", 30));
+        listaUsuarios.add(new Usuario(3L, "Diego", 40));
+        listaUsuarios.add(new Usuario(4L, "Rosa", 50));
     }
 
     @GetMapping
